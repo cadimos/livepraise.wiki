@@ -9,9 +9,9 @@ Neste local irá encontrar as respostas para as diversas perguntas que podem sur
 
 ## O que iremos ter aqui? ##
 
-* [O que é o Live Praise?](sobre)
+* [O que é o Live Praise?](Sobre)
 * [Requisitos Mínimos](Requisitos)
 * [Características](Características)
 * [Recursos do Sistema](Recursos)
 * [Itens Futuros](ItemFuturo)
-* [Alterações das versões](changelog)
+* [Alterações das versões](Changelog)
