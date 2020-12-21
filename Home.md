@@ -15,3 +15,4 @@ Neste local irá encontrar as respostas para as diversas perguntas que podem sur
 * [Recursos do Sistema](Recursos)
 * [Itens Futuros](ItemFuturo)
 * [Alterações das versões](Changelog)
+* [Instalação](Instalacao)
