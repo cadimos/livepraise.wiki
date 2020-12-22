@@ -36,4 +36,5 @@ O Live Praise usa um padrão para suas versão, como pode ser visto abaixo:
 
 # Filosofia Básica #
 
-Para tornar o uso do Live Praise com o minimo de interferência na maquina onde é instalado, incorporamos todos os recursos possíveis no próprio software afim de que não se faça necessário a instalação de outros softwares.
+Tornar o uso do Live Praise, o mais simples possível para se aprende.
+Interferência na maquina onde é instalado, incorporando todos os recursos possíveis no próprio software afim de que não se faça necessário a instalação de outros softwares.
