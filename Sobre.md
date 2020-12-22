@@ -1,10 +1,10 @@
 # Sobre o Live Praise #
 
-Live Praise é um software dedicado a exibição de Louvores, Bíblias, Videos e outras atividades na igreja. Com ele é possível realizar as tarefas essenciais para o bom andamento do culto de forma fácil e rápida, permitindo realizar operações Ao Vivo, que esteja fora do planejamento inicial, com agilidade.
+Live Praise é um software dedicado a exibição de Louvores, Bíblias, Videos e outras atividades na igreja. Ele é utilizado juntamente com um monitor, projetor(datashow). Com ele é possível realizar as tarefas essenciais, para o bom andamento do culto de forma fácil e rápida, permitindo realizar operações Ao Vivo, que esteja fora do planejamento inicial, com agilidade.
 
-O sistema é multiplataforma e com atualizações continuas com evolução continua para entregar o melhor para uso em sua igreja, garantindo a qualidade do culto, sempre com recursos novos.
+O sistema é multiplataforma e com atualizações continuas, com evolução continua, para entregar o melhor para uso em sua igreja, garantindo a qualidade do culto, sempre com recursos novos.
 
-O Live Praise começou a ser desenvolvido em 2018 e está sendo lançado em Maio de 2019, por onde já passou por vários testes em cultos na Igreja O Brasil para Cristo no Bairro de Perus em São Paulo.
+O Live Praise começou com a idéia em 2018, deste então já foi implantado em igrejas, e agora ganha suporte a atualizações automáticas.
 
 # Equipe Principal e Contribuidores #
 
@@ -14,7 +14,11 @@ Kerolen Lucena - Analise e Testes
 
 Sabrina Santos - Analise e Testes
 
-Temos todos os clientes como nossos colaboradores com sugestões de novas funcionalidades, informação de erros encontrados, etc.
+Mariana Severo - Análise e Testes
+
+Julia Severo - Operação
+
+Temos todos os que operam como nossos colaboradores com sugestões de novas funcionalidades, informação de erros encontrados, etc.
 
 # Versões #
 
@@ -26,11 +30,9 @@ O Live Praise usa itens de Terceiros para algumas das suas funcionalidades. E se
 
 # Controle de Versão #
 
-O Live Praise usa dois padrões para suas versão, como pode ser visto abaixo:
+O Live Praise usa um padrão para suas versão, como pode ser visto abaixo:
 
 1.0.0 = Padrão para versão estável sendo [versão principal].[versão menor].[versão correção]
-
-1.0.0-beta.1 = Padrão para versão Beta, para os testes de correções e atualização de versões sendo [versão principal].[versão menor].[versão correção com indicação de beta].[numero do teste]
 
 # Filosofia Básica #
 
