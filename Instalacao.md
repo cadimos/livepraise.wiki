@@ -4,7 +4,7 @@ O processo de instalação, foi pensando em ser o mais simples possível, mesmo 
 
 ## Windows
 
-Para realizar a instalação no windows, basta acessar o endereço de [Releases ](https://github.com/cadimos/livepraise/releases), e baixar a versão para windows, que termina com .exe ou [clicar aqui para baixar](https://github.com/cadimos/livepraise/releases/download/v0.0.1/Live-Praise-Setup-0.0.1.exe)
+Para realizar a instalação no windows, basta acessar o endereço de [Releases ](https://github.com/cadimos/livepraise/releases), e baixar a versão para windows, que termina com .exe ou [clicar aqui para baixar](https://github.com/cadimos/livepraise/releases/download/v0.0.2/Live-Praise-Setup-0.0.2.exe)
 
 ## Linux
 
