@@ -25,7 +25,6 @@ Suporte a exibição de videos do Youtube
 
 - captura de Camera
 
-
 - Modulo Berçario
 
 - Logo
@@ -34,6 +33,8 @@ opção de inserir logomarca na projeção
 - Acessar Site
 Opção de acessar um site.
 
-Opção de trocar a cor da letra rapidamente
+- Instalação de Biblias
+
+- Opção de trocar a cor da letra rapidamente
 
 Mais itens e detalhes em: https://github.com/cadimos/livepraise/issues
