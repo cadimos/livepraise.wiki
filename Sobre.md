@@ -36,5 +36,17 @@ O Live Praise usa um padrão para suas versão, como pode ser visto abaixo:
 
 # Filosofia Básica #
 
-Tornar o uso do Live Praise, o mais simples possível para se aprende.
-Interferência na maquina onde é instalado, incorporando todos os recursos possíveis no próprio software afim de que não se faça necessário a instalação de outros softwares.
+Tornar o uso do Live Praise, o mais simples possível para se aprender.
+Interferência minima na maquina onde é instalado, incorporando todos os recursos possíveis no próprio software afim de que não se faça necessário a instalação de outros softwares.
+
+# Softwares / Repositórios Utilizados #
+
+Agradecemos a cada um dos listados abaixo, por fazer ser possível a construção desse software. Que assim podemos disponibilizar a qualquer pessoa gratuitamente.
+
+[Biblias](https://github.com/damarals/biblias)
+
+[Desktop - Electron](https://www.electronjs.org)
+
+[Banco de Dados Sqlite3](https://www.npmjs.com/package/better-sqlite3)
+
+[Conversão de Video - FFMPEG](https://www.npmjs.com/package/ffmpeg-static)
